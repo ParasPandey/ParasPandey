@@ -68,7 +68,7 @@ I’m currently working as a <b>Frontend Engineer</b> building rich user experie
     <b>E-commerce Licensing Platform></b> — built from scratch with React, TS, Redux Toolkit, React Query, and Material UI.
   </li>
   <li>
-    <b>STYLE LOFT - ONLINE STORE</b> — dynamic form builder with validations & customization.
+    <b>STYLE LOFT - ONLINE STORE</b>
   </li>
 </ul>
 
