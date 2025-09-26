@@ -68,7 +68,7 @@ I’m currently working as a <b>Frontend Engineer</b> building rich user experie
     <b>E-commerce Licensing Platform></b> — built from scratch with React, TS, Redux Toolkit, React Query, and Material UI.
   </li>
   <li>
-    <b>>STYLE LOFT - ONLINE STORE</b> — dynamic form builder with validations & customization.
+    <b>STYLE LOFT - ONLINE STORE</b> — dynamic form builder with validations & customization.
   </li>
 </ul>
 
@@ -77,7 +77,7 @@ I’m currently working as a <b>Frontend Engineer</b> building rich user experie
 <h2>📊 GitHub Stats</h2>
 <p>
   <img src="https://github-readme-stats.vercel.app/api?username=ParasPandey&show_icons=true&theme=radical"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParasPandey&layout=compact&theme=radical"/>
+ <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=ParasPandey&hide=jupyter%20notebook&layout=compact&theme=radical"/>
 </p>
 
 <hr/>
